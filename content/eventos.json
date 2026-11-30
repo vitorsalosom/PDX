@@ -256,6 +256,19 @@
       "data": "2026-12-13",
       "cidade": "São Paulo SP",
       "local": "Amata"
+    },
+    {
+      "botao": "Em breve",
+      "titulo": "PDX SP",
+      "data": "2027-01-31",
+      "cidade": "São Paulo SP"
+    },
+    {
+      "botao": "Em breve",
+      "titulo": "Caraíva",
+      "data": "2026-12-26",
+      "cidade": "Caraíva BA",
+      "local": "Casa de Taipa"
     }
   ]
 }
