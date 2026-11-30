@@ -243,11 +243,19 @@
       "link": "https://ingresse.com/pdx-caraiva-voce-feliz-de-dia-01-11/"
     },
     {
-      "botao": "Em breve",
+      "botao": "Quero ser feliz",
       "titulo": "Campinas",
       "data": "2026-12-11",
       "cidade": "Campinas - SP",
-      "local": "Luau 7"
+      "local": "Luau 7",
+      "link": "https://byma.com.br/caraivasessions"
+    },
+    {
+      "botao": "Em breve",
+      "titulo": "PDX SP",
+      "data": "2026-12-13",
+      "cidade": "São Paulo SP",
+      "local": "Amata"
     }
   ]
 }
