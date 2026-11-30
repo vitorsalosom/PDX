@@ -1,222 +1,10 @@
 {
   "items": [
     {
-      "titulo": "Ribeirão Preto",
-      "data": "2026-08-22",
-      "cidade": "Ribeirão Preto - SP",
-      "link": "https://q2ingressos.com.br/events/dona-feijuca-2026"
-    },
-    {
-      "botao": "Quero ser feliz",
-      "titulo": "Caraíva - BA",
-      "data": "2026-08-29",
-      "cidade": "Caraíva - BA",
-      "link": "https://zig.tickets/eventos/pagode-do-xando-2908",
-      "local": "Casa de Taipa"
-    },
-    {
-      "titulo": "Caraíva",
-      "data": "2026-09-05",
-      "cidade": "Caraíva - BA",
-      "link": "https://www.ingresse.com/pdx-no-coco",
-      "local": "Coco Brasil"
-    },
-    {
-      "titulo": "Caraíva",
-      "data": "2026-09-06",
-      "cidade": "Caraíva - BA",
-      "link": "https://zig.tickets/eventos/pagode-do-xando-0609",
-      "local": "Casa de Taipa"
-    },
-    {
       "titulo": "Verão PDX Casa Coco",
       "data": "2026-12-28",
       "cidade": "Caraíva - BA",
       "link": "https://www.ingresse.com/verao-pdx-no-coco-27"
-    },
-    {
-      "botao": "Quero ser feliz",
-      "link": "https://zig.tickets/eventos/pagode-do-xando-2608",
-      "local": "Casa de Taipa",
-      "cidade": "Caraíva - BA",
-      "data": "2026-08-26",
-      "titulo": "Caraíva - BA"
-    },
-    {
-      "botao": "Quero ser feliz",
-      "data": "2026-09-02",
-      "local": "Casa de Taipa",
-      "link": "https://zig.tickets/eventos/pagode-do-xando-0209",
-      "cidade": "Caraíva - BA",
-      "titulo": "Caraíva - BA"
-    },
-    {
-      "botao": "Quero ser feliz",
-      "data": "2026-09-09",
-      "link": "https://zig.tickets/eventos/pagode-do-xando-0909",
-      "local": "Casa de Taipa",
-      "cidade": "Caraíva - BA",
-      "titulo": "Caraíva - BA"
-    },
-    {
-      "botao": "Vem ser feliz",
-      "titulo": "São Paulo",
-      "data": "2026-11-07",
-      "cidade": "São Paulo - SP",
-      "local": "Bosque Clube Espéria ",
-      "link": "https://www.sympla.com.br/evento/pagode-do-xando---sp/3596331?d=pdx"
-    },
-    {
-      "botao": "Vem ser feliz",
-      "titulo": "Rio de Janeiro",
-      "data": "2026-10-17",
-      "cidade": "Rio de Janeiro - RJ",
-      "local": "Caza Lagoa",
-      "link": "https://www.sympla.com.br/evento/pdx-caraiva-no-rio-de-janeiro/3581335?d=PDX  "
-    },
-    {
-      "botao": "Vem ser feliz",
-      "titulo": "Vitória ",
-      "data": "2026-11-14",
-      "cidade": "Vitória - ES",
-      "local": "Na Vista",
-      "link": "https://www.blueticket.com.br/evento/41974/"
-    },
-    {
-      "botao": "Quero ser feliz",
-      "titulo": "Caraíva",
-      "data": "2026-09-12",
-      "local": "Casa de Taipa",
-      "link": "https://zig.tickets/eventos/pagode-do-xando-1209",
-      "cidade": "Caraíva - BA"
-    },
-    {
-      "botao": "Quero ser feliz",
-      "titulo": "Caraíva",
-      "data": "2026-09-19",
-      "link": "https://zig.tickets/eventos/pagode-do-xando-1909",
-      "local": "Casa de Taipa",
-      "cidade": "Caraíva - BA"
-    },
-    {
-      "botao": "Quero ser feliz",
-      "link": "https://zig.tickets/eventos/pagode-do-xando-1609",
-      "local": "Casa de Taipa",
-      "data": "2026-09-16",
-      "cidade": "Caraíva - BA",
-      "titulo": "Caraíva"
-    },
-    {
-      "botao": "Quero ser feliz",
-      "data": "2026-09-30",
-      "cidade": "Caraíva - BA",
-      "local": "Casa de Taipa",
-      "titulo": "Caraíva",
-      "link": "https://zig.tickets/eventos/pagode-do-xando-3009"
-    },
-    {
-      "botao": "Quero ser feliz",
-      "data": "2026-10-03",
-      "cidade": "Caraíva - BA",
-      "local": "Casa de Taipa",
-      "link": "https://zig.tickets/eventos/pagode-do-xando-0310",
-      "titulo": "Caraíva"
-    },
-    {
-      "botao": "Vem ser feliz",
-      "titulo": "Caraíva",
-      "data": "2026-10-07",
-      "local": "Casa de Taipa",
-      "link": "https://zig.tickets/eventos/pdx-caraiva-0710",
-      "cidade": "Caraíva - BA"
-    },
-    {
-      "botao": "Vem ser feliz",
-      "data": "2026-10-10",
-      "titulo": "Caraíva",
-      "local": "Casa de Taipa",
-      "cidade": "Caraíva - BA",
-      "link": "https://zig.tickets/eventos/pdx-caraiva-1010"
-    },
-    {
-      "botao": "Vem ser feliz",
-      "data": "2026-10-14",
-      "titulo": "Caraíva",
-      "local": "Casa de Taipa",
-      "cidade": "Caraíva - BA",
-      "link": "https://zig.tickets/eventos/pdx-caraiva-1410"
-    },
-    {
-      "botao": "Vem ser feliz",
-      "titulo": "Belo Horizonte",
-      "data": "2026-11-28",
-      "cidade": "Belo Horizonte - BH",
-      "local": "Mercado do Cruzeiro",
-      "link": "https://www.ingresse.com/pdx-caraiva-em-bh/"
-    },
-    {
-      "botao": "Vem ser feliz",
-      "titulo": "Caraíva ",
-      "data": "2026-10-21",
-      "cidade": "Caraíva - BA",
-      "local": "Casa de Taipa",
-      "link": "https://zig.tickets/eventos/pdx-caraiva-2110"
-    },
-    {
-      "botao": "Vem ser feliz",
-      "titulo": "Caraíva",
-      "data": "2026-10-24",
-      "cidade": "Caraíva - BA",
-      "local": "Casa de Taipa",
-      "link": "https://zig.tickets/eventos/pdx-caraiva-2410"
-    },
-    {
-      "botao": "Vem ser feliz",
-      "titulo": "Caraíva ",
-      "data": "2026-10-28",
-      "cidade": "Caraíva - BA",
-      "local": "Casa de Taipa",
-      "link": "https://zig.tickets/eventos/pdx-caraiva-2810"
-    },
-    {
-      "botao": "Vem ser feliz",
-      "titulo": "Caraíva - especial Dia das Bruxas",
-      "data": "2026-10-31",
-      "cidade": "Caraíva - BA",
-      "local": "Casa de Taipa ",
-      "link": "https://zig.tickets/eventos/pdx-caraiva-3110-especial-dia-das-bruxas"
-    },
-    {
-      "botao": "Vem ser feliz",
-      "titulo": "Caraíva",
-      "data": "2026-11-04",
-      "cidade": "Caraíva - BA",
-      "local": "Casa de Taipa ",
-      "link": "https://zig.tickets/eventos/pdx-caraiva-0411"
-    },
-    {
-      "botao": "Vem ser feliz",
-      "data": "2026-11-18",
-      "cidade": "Caraíva - BA",
-      "local": "Casa de Taipa",
-      "titulo": "Caraíva",
-      "link": "https://www.sympla.com.br/evento/pdx-caraiva-18-11/3651457"
-    },
-    {
-      "botao": "Vem ser feliz",
-      "titulo": "Caraíva",
-      "data": "2026-11-21",
-      "cidade": "Caraíva - BA",
-      "local": "Casa de Taipa",
-      "link": "https://www.sympla.com.br/evento/pdx-caraiva/3658292"
-    },
-    {
-      "botao": "Vem ser feliz",
-      "titulo": "Caraíva ",
-      "data": "2026-11-25",
-      "cidade": "Caraíva - BA",
-      "local": "Casa de Taipa",
-      "link": "https://www.sympla.com.br/evento/pdx-caraiva/3658307"
     },
     {
       "botao": "Vem ser feliz",
@@ -225,22 +13,6 @@
       "cidade": "Salvador - BA",
       "link": "https://vendas.ticketmaker.com.br/evento/pura-vida-festival/29711-878",
       "local": "Lôro Praia do Flamengo "
-    },
-    {
-      "botao": "Quero ser feliz",
-      "link": "https://zig.tickets/eventos/pdx-caraiva-2609",
-      "data": "2026-09-26",
-      "cidade": "Caraíva - BA",
-      "local": "Casa de Taipa",
-      "titulo": "Caraíva"
-    },
-    {
-      "botao": "Vem ser feliz ",
-      "data": "2026-11-01",
-      "titulo": "Caraíva ",
-      "cidade": "Caraíva - BA",
-      "local": "Odara Mar",
-      "link": "https://ingresse.com/pdx-caraiva-voce-feliz-de-dia-01-11/"
     },
     {
       "botao": "Quero ser feliz",
@@ -279,6 +51,13 @@
     {
       "botao": "Em breve",
       "data": "2026-12-02",
+      "cidade": "Caraíva BA",
+      "local": "Casa de Taipa",
+      "titulo": "Caraíva"
+    },
+    {
+      "botao": "Em breve",
+      "data": "2026-11-07",
       "cidade": "Caraíva BA",
       "local": "Casa de Taipa",
       "titulo": "Caraíva"
