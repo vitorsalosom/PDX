@@ -47,6 +47,13 @@
       "titulo": "Rio de Janeiro",
       "data": "2027-02-04",
       "cidade": "Rio de Janeiro RJ"
+    },
+    {
+      "botao": "Em breve",
+      "titulo": "Caraíva",
+      "data": "2026-12-02",
+      "cidade": "Caraíva BA",
+      "local": "Casa de Taipa"
     }
   ]
 }
