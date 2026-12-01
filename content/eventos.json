@@ -49,11 +49,12 @@
       "cidade": "Rio de Janeiro RJ"
     },
     {
-      "botao": "Em breve",
+      "botao": "Quero ser feliz",
       "titulo": "Caraíva",
       "data": "2026-12-02",
       "cidade": "Caraíva BA",
-      "local": "Casa de Taipa"
+      "local": "Casa de Taipa",
+      "link": "https://www.sympla.com.br/evento/pdx-caraiva---0212/3671461"
     }
   ]
 }
