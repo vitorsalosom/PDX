@@ -37,11 +37,12 @@
       "cidade": "São Paulo SP"
     },
     {
-      "botao": "Em breve",
+      "botao": "Quero ser feliz",
       "titulo": "Caraíva",
       "data": "2026-12-26",
       "cidade": "Caraíva BA",
-      "local": "Casa de Taipa"
+      "local": "Casa de Taipa",
+      "link": "https://www.sympla.com.br/evento/pdx--caraiva---2612/3660056"
     },
     {
       "botao": "Em breve",
@@ -64,6 +65,14 @@
       "cidade": "Caraíva BA",
       "local": "Casa de Taipa",
       "link": "https://www.sympla.com.br/evento/pdx-caraiva---0512/3671469"
+    },
+    {
+      "botao": "Quero ser feliz",
+      "link": "https://www.sympla.com.br/evento/5521---caraiva/3642076?d=PDX",
+      "local": "Casa de Taipa",
+      "cidade": "Caraíva - BA",
+      "data": "2027-01-05",
+      "titulo": "5521 + PDX Caraíva"
     }
   ]
 }
